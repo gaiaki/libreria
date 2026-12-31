@@ -1,12 +1,12 @@
 {
   "name": "Gestione Libri",
   "short_name": "Libri",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#2563eb",
   "icons": [
-    {
+    0:{
       "src": "icon.png",
       "sizes": "512x512",
       "type": "image/png"
